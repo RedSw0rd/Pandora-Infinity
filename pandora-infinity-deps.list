@@ -23,6 +23,7 @@ libsodium-dev
 libsqlite3-dev
 cryptsetup
 locales
+docker.io
 bluetooth
 bluez-tools
 php
