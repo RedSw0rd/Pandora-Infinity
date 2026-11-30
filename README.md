@@ -1,8 +1,7 @@
 # Pandora Infinity
 
-Project Name : PANDORA INFINITY
+Project Name : PANDORA INFINITY - Parasitic Meta-OS
 
-Codename : P.H.A.N.T.O.M
 
 Hi everybody,
 
