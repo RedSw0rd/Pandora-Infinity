@@ -47,6 +47,7 @@ apksigner
 sqlite3
 podman
 dnsmasq
+isc-dhcp-client
 tmux
 jq
 yt-dlp
@@ -83,7 +84,7 @@ atop
 bmon
 pktstat
 tcpick
-iotop
+iotop-c
 bridge-utils
 atftpd
 gpsd
