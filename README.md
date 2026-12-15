@@ -28,9 +28,7 @@ chmod +x pandora-insertion.sh
 ```
 
 Install the third layer:
-
 Open a terminal, switch into system mode and install the arsenal.
-
 ```bash
 :sys
 :forge assemble
