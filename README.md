@@ -27,7 +27,8 @@ chmod +x pandora-insertion.sh
 ./pandora-insertion.sh
 ```
 
-Install the second layer:
+Install the third layer:
+
 Open a terminal, switch into system mode and install the arsenal.
 
 ```bash
