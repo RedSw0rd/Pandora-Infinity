@@ -2,7 +2,7 @@
 
 Project Name : PANDORA INFINITY - Parasitic Meta-OS
 
-<img src="pandora.png" alt="Pandora Infinity Interface" width="600" />
+<img src="pandora.png" alt="Pandora Infinity Interface" width="400" />
 
 
 Hi everybody,
