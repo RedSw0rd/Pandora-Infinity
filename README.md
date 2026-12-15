@@ -14,8 +14,25 @@ You will find more informations here : https://www.redsword.io
 
 ## Quick Install
 
+Install the first layer:
 ```bash
-wget 
+wget https://raw.githubusercontent.com/RedSw0rd/PandoraInfinity/main/pandora-infinity-deps.list
+apt-get -y install $(cat pandora-infinity-deps.list)
+```
+
+Install the second layer:
+```bash
+wget https://raw.githubusercontent.com/RedSw0rd/PandoraInfinity/main/pandora-insertion.sh
+chmod +x pandora-insertion.sh
+./pandora-insertion.sh
+```
+
+Install the second layer:
+Open a terminal, switch into system mode and install the arsenal.
+
+```bash
+:sys
+:forge assemble
 ```
 
 
