@@ -48,6 +48,7 @@ sqlite3
 podman
 dnsmasq
 isc-dhcp-client
+rsyslog
 tmux
 jq
 yt-dlp
@@ -57,7 +58,6 @@ cmatrix
 elinks
 irssi
 mc
-irssi
 geoipupdate
 git
 dos2unix
