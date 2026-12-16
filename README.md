@@ -14,9 +14,12 @@ You will find more informations here : https://www.redsword.io
 
 ## Quick Install
 
-Required:
-* A fresh Kali Linux.
+WARNING: NOT READY - NOT FUNCTIONAL - PANDORA NOT PUBLISHED YET
 
+Required:
+* A fresh Kali Linux
+* 4 Go RAM
+* 100 Go storage
 
 
 Install the first layer:
