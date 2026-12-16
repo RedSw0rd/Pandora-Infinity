@@ -14,6 +14,11 @@ You will find more informations here : https://www.redsword.io
 
 ## Quick Install
 
+Required:
+* A fresh Kali Linux.
+
+
+
 Install the first layer:
 ```bash
 wget https://raw.githubusercontent.com/RedSw0rd/PandoraInfinity/main/pandora-infinity-deps.list
