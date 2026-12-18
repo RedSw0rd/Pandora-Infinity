@@ -46,6 +46,7 @@ zipalign
 apksigner
 sqlite3
 podman
+podman-compose
 dnsmasq
 isc-dhcp-client
 rsyslog
